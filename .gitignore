@@ -1,0 +1,15 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+phone/build/
+*.keystore
+*.jks
+*.apk
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
